@@ -1,0 +1,1 @@
+{"format_version":1,"version":1,"fields":{"companion_url":{"type":"string","label":"Companion URL (http://PC-IP:17944)","default":""},"access_token":{"type":"string","label":"Companion display token","default":""}}}

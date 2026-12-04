@@ -1,0 +1,36 @@
+{
+  "name": "codexstatus",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Local Codex desktop and CLI session monitor. Requires companion.",
+  "author": "cassiodeveloper",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc",
+    "build": "busy-cli build --bundle --emit both",
+    "app:install": "busy-cli app install",
+    "app:uninstall": "busy-cli app uninstall",
+    "app:run": "busy-cli app run",
+    "app:stop": "busy-cli app stop",
+    "postinstall": "node scripts/fix-busy-cli.mjs",
+    "test": "node --test test/*.test.mjs",
+    "companion:start": "node companion/server.mjs",
+    "setup": "node companion/setup.mjs"
+  },
+  "engines": {
+    "node": ">=24 <26"
+  },
+  "devDependencies": {
+    "@busy-app/cli": "^0.6.0",
+    "typescript": "~6.0.3",
+    "vite": "8.1.6"
+  },
+  "dependencies": {
+    "@busy-app/busy-lib": "^0.21.1"
+  },
+  "overrides": {
+    "@busy-app/cli": {
+      "vite": "$vite"
+    }
+  }
+}
